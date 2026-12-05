@@ -1,0 +1,111 @@
+{
+  "snapshot": "github-pages",
+  "date": "2026-12-05",
+  "pages": [
+    {
+      "path": "/",
+      "checks": {
+        "one_h1": true,
+        "description": true,
+        "canonical": true,
+        "lang_en": true,
+        "static_main_content": true,
+        "internal_links_resolve": true
+      }
+    },
+    {
+      "path": "/guides/",
+      "checks": {
+        "one_h1": true,
+        "description": true,
+        "canonical": true,
+        "lang_en": true,
+        "static_main_content": true,
+        "internal_links_resolve": true
+      }
+    },
+    {
+      "path": "/guides/ai-product-video-workflow/",
+      "checks": {
+        "one_h1": true,
+        "description": true,
+        "canonical": true,
+        "lang_en": true,
+        "static_main_content": true,
+        "internal_links_resolve": true,
+        "article_breadcrumb_schema": true
+      }
+    },
+    {
+      "path": "/guides/ai-video-storyboard/",
+      "checks": {
+        "one_h1": true,
+        "description": true,
+        "canonical": true,
+        "lang_en": true,
+        "static_main_content": true,
+        "internal_links_resolve": true,
+        "article_breadcrumb_schema": true
+      }
+    },
+    {
+      "path": "/guides/choose-ai-video-workflow/",
+      "checks": {
+        "one_h1": true,
+        "description": true,
+        "canonical": true,
+        "lang_en": true,
+        "static_main_content": true,
+        "internal_links_resolve": true,
+        "article_breadcrumb_schema": true
+      }
+    },
+    {
+      "path": "/tools/video-brief/",
+      "checks": {
+        "one_h1": true,
+        "description": true,
+        "canonical": true,
+        "lang_en": true,
+        "static_main_content": true,
+        "internal_links_resolve": true
+      }
+    },
+    {
+      "path": "/about/",
+      "checks": {
+        "one_h1": true,
+        "description": true,
+        "canonical": true,
+        "lang_en": true,
+        "static_main_content": true,
+        "internal_links_resolve": true
+      }
+    },
+    {
+      "path": "/privacy/",
+      "checks": {
+        "one_h1": true,
+        "description": true,
+        "canonical": true,
+        "lang_en": true,
+        "static_main_content": true,
+        "internal_links_resolve": true
+      }
+    },
+    {
+      "path": "/404/",
+      "checks": {
+        "one_h1": true,
+        "description": true,
+        "canonical": true,
+        "lang_en": true,
+        "static_main_content": true,
+        "internal_links_resolve": true
+      }
+    }
+  ],
+  "unique_titles": true,
+  "sitemap_parseable": true,
+  "failed_checks": 0
+}

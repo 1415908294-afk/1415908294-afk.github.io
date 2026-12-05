@@ -1,0 +1,102 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "bytes": 4219,
+    "correct_site": true,
+    "canonical_correct": true,
+    "old_origin_present": false
+  },
+  {
+    "path": "/guides/",
+    "status": 200,
+    "bytes": 2823,
+    "correct_site": true,
+    "canonical_correct": true,
+    "old_origin_present": false
+  },
+  {
+    "path": "/guides/ai-product-video-workflow/",
+    "status": 200,
+    "bytes": 7156,
+    "correct_site": true,
+    "canonical_correct": true,
+    "old_origin_present": false
+  },
+  {
+    "path": "/guides/ai-video-storyboard/",
+    "status": 200,
+    "bytes": 5605,
+    "correct_site": true,
+    "canonical_correct": true,
+    "old_origin_present": false
+  },
+  {
+    "path": "/guides/choose-ai-video-workflow/",
+    "status": 200,
+    "bytes": 5724,
+    "correct_site": true,
+    "canonical_correct": true,
+    "old_origin_present": false
+  },
+  {
+    "path": "/tools/video-brief/",
+    "status": 200,
+    "bytes": 3359,
+    "correct_site": true,
+    "canonical_correct": true,
+    "old_origin_present": false
+  },
+  {
+    "path": "/about/",
+    "status": 200,
+    "bytes": 3054,
+    "correct_site": true,
+    "canonical_correct": true,
+    "old_origin_present": false
+  },
+  {
+    "path": "/privacy/",
+    "status": 200,
+    "bytes": 2508,
+    "correct_site": true,
+    "canonical_correct": true,
+    "old_origin_present": false
+  },
+  {
+    "path": "/style.css",
+    "status": 200,
+    "bytes": 4209,
+    "correct_site": null,
+    "canonical_correct": null,
+    "old_origin_present": false
+  },
+  {
+    "path": "/app.js",
+    "status": 200,
+    "bytes": 1145,
+    "correct_site": null,
+    "canonical_correct": null,
+    "old_origin_present": false
+  },
+  {
+    "path": "/robots.txt",
+    "status": 200,
+    "bytes": 77,
+    "correct_site": null,
+    "canonical_correct": null,
+    "old_origin_present": false
+  },
+  {
+    "path": "/sitemap.xml",
+    "status": 200,
+    "bytes": 910,
+    "correct_site": null,
+    "canonical_correct": null,
+    "old_origin_present": false
+  },
+  {
+    "path": "/missing-page-check-20261205/",
+    "status": 404
+  }
+]
