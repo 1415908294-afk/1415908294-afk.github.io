@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://1415908294-afk.github.io/sitemap.xml
