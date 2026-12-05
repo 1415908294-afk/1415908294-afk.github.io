@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-05",
+  "release": "SaaS product website and functional browser workspace",
+  "route_count": 22,
+  "features": [
+    "new and edit briefs",
+    "template deep links",
+    "multiple local projects",
+    "save and reopen",
+    "editable shot list",
+    "review gate",
+    "text export",
+    "JSON backup export",
+    "JSON import as new project",
+    "invalid JSON rejection"
+  ],
+  "qa": {
+    "browser": "isolated Microsoft Edge via Playwright CLI",
+    "workflow_scenario_completed": true,
+    "export_file_contents_verified": true,
+    "mobile_home_no_horizontal_overflow": true,
+    "mobile_workspace_no_horizontal_overflow": true,
+    "screenshots_visually_reviewed": [
+      "desktop home",
+      "desktop workspace",
+      "mobile home"
+    ],
+    "console_errors_at_final_check": 0
+  },
+  "data_storage": "browser localStorage; no cloud accounts or live collaboration",
+  "gsc_verification_tag_retained": true,
+  "search_indexing": "not_verified",
+  "user_confirmed_gsc_ownership": true
+}
