@@ -1,0 +1,27 @@
+{
+  "name": "FrameBrief",
+  "url": "https://1415908294-afk.github.io/",
+  "edition": "Free browser edition",
+  "updated": "2026-12-05",
+  "primary_task": "Plan product video briefs, shot lists and production handoffs",
+  "capabilities": [
+    "save incomplete drafts",
+    "edit shot objectives and directions",
+    "review checklist",
+    "text export for completed briefs",
+    "JSON backup and import"
+  ],
+  "storage": "Brief contents remain in browser localStorage unless the user exports and shares files.",
+  "analytics": "Optional PostHog action events after explicit consent; no brief text or recordings.",
+  "limitations": [
+    "no cloud accounts",
+    "no live collaboration",
+    "no automated video generation API",
+    "no enterprise security certification"
+  ],
+  "sources": [
+    "https://1415908294-afk.github.io/product/",
+    "https://1415908294-afk.github.io/privacy/",
+    "https://1415908294-afk.github.io/changelog/"
+  ]
+}

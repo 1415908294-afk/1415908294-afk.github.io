@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-05",
+  "source": "isolated browser and actual PostHog raw-record readback",
+  "classification": "internal synthetic tests; not real user growth",
+  "browser_checks_passed": 16,
+  "sdk_events_matched_in_cloud": 7,
+  "no_capture_before_consent": true,
+  "decline_keeps_product_usable": true,
+  "withdrawal_stops_tracking": true,
+  "brief_text_in_analytics": false,
+  "draft_improvement_functionally_verified": true,
+  "real_activation_impact": "not_measured",
+  "google_bing_indexing": "not_verified",
+  "ai_citation_result": "not_measured"
+}

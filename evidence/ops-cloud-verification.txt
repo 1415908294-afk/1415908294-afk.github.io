@@ -1,0 +1,9 @@
+Project 774591. Synthetic internal test only. Seven event_id values reconciled against captured events.
+event_name|event_id|product_name|internal_test|test_run|captured_at
+fb_visit_started|b5fcd1ad-10f6-43b5-8b17-8c23bdcb2f75|framebrief|True|ops_20261205_a2|2026-12-05T15:29:40.751000Z
+fb_workspace_opened|5c948b79-0a2c-4615-a598-3ca44cd12cc4|framebrief|True|ops_20261205_a2|2026-12-05T15:29:40.754000Z
+fb_template_selected|c5be6af3-f121-455b-922e-577b5aff160b|framebrief|True|ops_20261205_a2|2026-12-05T15:29:40.785000Z
+fb_template_selected|c3d9422c-401c-4b97-848d-89bd47a913cd|framebrief|True|ops_20261205_a2|2026-12-05T15:29:40.797000Z
+fb_brief_saved|0923e75d-822e-4177-92e5-62c99371e896|framebrief|True|ops_20261205_a2|2026-12-05T15:29:41.147000Z
+fb_qualified_export|f570713a-65cf-44ea-9fdc-6497676b9336|framebrief|True|ops_20261205_a2|2026-12-05T15:29:41.176000Z
+fb_brief_exported|4c1248ca-6672-4777-a1b4-6b6e0c669b28|framebrief|True|ops_20261205_a2|2026-12-05T15:29:41.177000Z

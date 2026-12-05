@@ -1,0 +1,1 @@
+window.FRAMEBRIEF_ANALYTICS={"token": "phc_zqPm5RypuxoZpyeDrUfJdCdmQLau5G6Z5ZyjPs5fBeuB", "host": "https://us.i.posthog.com", "sdkUrl": "https://cdn.jsdelivr.net/npm/posthog-js@1.457.11/dist/array.js", "integrity": "sha384-ZbaWUOvULYPmYsaE1a4fH4LaMsGNpFWvNDHDD7l1ILaktWWP8gIYfbD/h3qkbWMY"};

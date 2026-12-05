@@ -1,0 +1,21 @@
+{
+  "product": "framebrief",
+  "project_id": 774591,
+  "events": {
+    "fb_visit_started": "同意后的标签页访问开始；不是全站 PV",
+    "fb_workspace_opened": "打开产品工作台",
+    "fb_template_selected": "选择模板或空白简报；模板枚举",
+    "fb_brief_saved": "本地成功保存；is_new/is_complete/shot_count，不含正文",
+    "fb_brief_exported": "浏览器触发下载；format 和完成度",
+    "fb_qualified_export": "自己的核心字段完整且触发文本导出；不等于下载完成或任务成功",
+    "fb_action_failed": "业务枚举失败原因，不含错误堆栈",
+    "fb_feedback_opened": "打开反馈入口，不等于已提交反馈"
+  },
+  "primary_proposed_metric": "同意统计的匿名浏览器，在7天内从访问到合格文本导出的转化。项目提议口径，非治理指标。",
+  "exclusions": {
+    "product": "framebrief",
+    "is_test": false
+  },
+  "privacy": "默认不采集；明确同意后才加载SDK。无自动点击、表单内容、录屏或个人档案。",
+  "source_limit": "referrer / campaign 仅线索，不等于搜索排名或AI引用。"
+}

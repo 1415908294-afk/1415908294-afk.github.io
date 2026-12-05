@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-05",
+  "problem_source": "implementation review and controlled task tests, not customer interviews",
+  "before": "required core fields prevented early draft saving",
+  "change": "allow partial Draft save; require own core fields for text export; retain review gate",
+  "expected_effect": "reduce early planning friction",
+  "validation": "functional regression and internal-test analytics pipeline; no real growth result yet",
+  "experiment_type": "sequential product iteration, not randomized A/B"
+}
