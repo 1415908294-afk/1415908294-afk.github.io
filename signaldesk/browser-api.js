@@ -1,14 +1,17 @@
 /* Browser edition: one versioned, atomic localStorage snapshot; API key is memory-only. */
 (()=>{
- const KEY='signaldesk-public-v1', TYPES=['个人测试','公开讨论','访谈记录','演示数据'], STATES=['待分析','待验证','开发中','已验收'];
+ const KEY='signaldesk-public-v1', TYPES=['个人测试','公开讨论','访谈记录','研究资料','演示数据'], STATES=['待分析','待验证','开发中','已验收'];
  let memory, config={configured:false,base_url:'https://api.deepseek.com',model:'deepseek-chat',key:''}, queue=Promise.resolve();
  const clone=x=>JSON.parse(JSON.stringify(x)), now=()=>Date.now()/1000, id=()=>crypto.randomUUID();
  function str(d,k,max=5000,required=true){let v=d[k]??'';if(typeof v!=='string'||v.length>max||(required&&!v.trim()))throw Error('请检查字段：'+k);return v.trim()}
  function validate(s){
+  if(s.products===undefined)s.products=[];
+  if(!Array.isArray(s.products)||s.products.length>2000)throw Error('产品研究档案格式无效');
   for(let k of ['projects','feedback','requirements','history','analyses'])if(!Array.isArray(s[k])||s[k].length>10000)throw Error('无效备份：'+k);
   if(!s.projects.length)throw Error('备份至少需要一个项目');
   let p=new Set(),f=new Map(),r=new Set();
   for(let x of s.projects){str(x,'id',100);str(x,'name',80);if(p.has(x.id))throw Error('重复项目ID');p.add(x.id)}
+  let productIds=new Set();for(let x of s.products){for(let k of ['id','name','scenario','audience','workflow','strengths','limits','source','date','status','opportunity'])str(x,k,k==='id'?100:5000,k!=='opportunity');if(productIds.has(x.id)||!p.has(x.project)||!['演示档案','待核对','已人工核对'].includes(x.status))throw Error('产品研究档案字段无效');productIds.add(x.id)}
   for(let x of s.feedback){str(x,'id',100);str(x,'text',3000);str(x,'source',500);if(f.has(x.id)||!p.has(x.project)||!TYPES.includes(x.kind)||![1,2,3].includes(x.impact)||!['待核对','支持立项','证据不足'].includes(x.review))throw Error('备份反馈字段无效');f.set(x.id,x.project)}
   for(let x of s.requirements){str(x,'id',100);for(let k of ['title','scenario','solution','criteria'])str(x,k);str(x,'owner',80,false);str(x,'result',5000,false);if(r.has(x.id)||!p.has(x.project)||!STATES.includes(x.status)||!['P0','P1','P2'].includes(x.priority)||(x.status==='已验收'&&!x.result.trim()))throw Error('无效需求状态');let ids=JSON.parse(x.evidence);if(!Array.isArray(ids)||!ids.length||ids.some(i=>f.get(i)!==x.project))throw Error('需求引用无效');r.add(x.id)}
   for(let x of s.history){if(!r.has(x.req))throw Error('历史关联不存在');str(x,'action',500)}
@@ -31,6 +34,7 @@
   let s=await load();if(path==='state')return s;
   if(path==='ai/analyze')return analyze(d,s);
   if(path==='project'){s.projects.push({id:id(),name:str(d,'name',80)})}
+  else if(path==='product'){let pid=d.id||id(),old=s.products.find(x=>x.id===pid);if(old&&old.project!==d.project)throw Error('不能跨项目修改档案');let r={id:pid,project:d.project};for(let k of ['name','scenario','audience','workflow','strengths','limits','source','date','status','opportunity'])r[k]=str(d,k,5000,k!=='opportunity');const index=s.products.findIndex(x=>x.id===pid);if(index>=0)s.products[index]=r;else s.products.push(r)}
   else if(path==='feedback'||path==='import'){if(!s.projects.some(x=>x.id===d.project))throw Error('项目不存在');let rows=path==='feedback'?[d]:d.rows;if(!Array.isArray(rows)||!rows.length||rows.length>500)throw Error('每批1—500条');let added=0,skipped=0;for(let row of rows){let text=str(row,'text',3000),source=str(row,'source',500),kind=row.kind||'个人测试',impact=Number(row.impact||2);if(!TYPES.includes(kind)||![1,2,3].includes(impact))throw Error('类型或影响程度无效');if(s.feedback.some(x=>x.project===d.project&&x.text.replace(/\s/g,'')===text.replace(/\s/g,''))){skipped++;continue}s.feedback.push({id:id(),project:d.project,text,source,kind,impact,review:'待核对',created:now()});added++}save(s);return {ok:true,added,skipped}}
   else if(path==='review'){let r=s.feedback.find(x=>x.id===d.id);if(!r||!['待核对','支持立项','证据不足'].includes(d.review))throw Error('审核状态无效');r.review=d.review}
   else if(path==='requirement'){let rid=d.id||id(),old=s.requirements.find(x=>x.id===rid);if(old&&old.project!==d.project)throw Error('不能跨项目修改');let r={id:rid,project:d.project};for(let k of ['title','scenario','solution','criteria'])r[k]=str(d,k);r.owner=str(d,'owner',80,false);r.result=str(d,'result',5000,false);r.status=d.status;r.priority=d.priority;r.evidence=JSON.stringify(d.evidence);r.updated=now();s.requirements=s.requirements.filter(x=>x.id!==rid);s.requirements.push(r);s.history.push({id:id(),req:rid,action:old?old.status+' → '+r.status:'创建需求',created:now()})}

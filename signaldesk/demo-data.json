@@ -381,5 +381,49 @@
       "usage": "{}",
       "created": 1796884568.0194805
     }
+  ],
+  "products": [
+    {
+      "id": "SIM-PRODUCT-1",
+      "project": "demo-ai-research-final",
+      "name": "示例·广告素材助手A",
+      "scenario": "广告营销",
+      "audience": "负责多渠道素材的运营，批量生成脚本并审核",
+      "workflow": "产品资料 → 生成脚本 → 人工修改 → 导出",
+      "strengths": "演示设定：支持脚本草稿和版本记录",
+      "limits": "合成档案；未实际测试生成效果、计费、版权或速度",
+      "source": "SIMULATED/产品拆解/1",
+      "date": "2026-12-10",
+      "status": "演示档案",
+      "opportunity": "验证产品事实能否跟随脚本输出；用同一产品资料做5次核对"
+    },
+    {
+      "id": "SIM-PRODUCT-2",
+      "project": "demo-ai-research-final",
+      "name": "示例·社区反馈助手B",
+      "scenario": "游戏社区",
+      "audience": "社区运营，按版本整理玩家问题",
+      "workflow": "社区摘录 → 标记版本 → 主题整理 → 周报",
+      "strengths": "演示设定：按主题与版本归类",
+      "limits": "合成档案；不声称已连接真实社区或访问私域数据",
+      "source": "SIMULATED/产品拆解/2",
+      "date": "2026-12-10",
+      "status": "演示档案",
+      "opportunity": "增加抽样方式说明，检查不同版本反馈是否混合"
+    },
+    {
+      "id": "SIM-PRODUCT-3",
+      "project": "demo-ai-research-final",
+      "name": "示例·达人交接助手C",
+      "scenario": "达人/KOL",
+      "audience": "品牌运营，与创作者沟通素材要求",
+      "workflow": "需求说明 → 素材版本 → 审核意见 → 交接",
+      "strengths": "演示设定：素材清单与人工审核记录",
+      "limits": "合成档案；没有真实达人合作与授权数据",
+      "source": "SIMULATED/产品拆解/3",
+      "date": "2026-12-10",
+      "status": "演示档案",
+      "opportunity": "用交接任务核对版本号、授权说明、负责人是否齐全"
+    }
   ]
 }
