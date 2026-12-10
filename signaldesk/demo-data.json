@@ -1,0 +1,385 @@
+{
+  "projects": [
+    {
+      "id": "demo-ai-research-final",
+      "name": "AI产品研究 · 完整模拟案例"
+    }
+  ],
+  "feedback": [
+    {
+      "id": "SIM-01-01",
+      "project": "demo-ai-research-final",
+      "text": "汇报里的结论没有原始链接，无法查证。",
+      "source": "SIMULATED/来源追溯/1",
+      "kind": "演示数据",
+      "impact": 3,
+      "review": "支持立项",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-01-02",
+      "project": "demo-ai-research-final",
+      "text": "同一观点引用了重复帖子，看不出独立样本。",
+      "source": "SIMULATED/来源追溯/2",
+      "kind": "演示数据",
+      "impact": 3,
+      "review": "待核对",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-01-03",
+      "project": "demo-ai-research-final",
+      "text": "导出周报后引用编号丢失。",
+      "source": "SIMULATED/来源追溯/3",
+      "kind": "演示数据",
+      "impact": 3,
+      "review": "证据不足",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-01-04",
+      "project": "demo-ai-research-final",
+      "text": "需要区分个人试用和社区用户反馈。",
+      "source": "SIMULATED/来源追溯/4",
+      "kind": "演示数据",
+      "impact": 3,
+      "review": "待核对",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-02-01",
+      "project": "demo-ai-research-final",
+      "text": "生成脚本失败后刚才的输入全没了。",
+      "source": "SIMULATED/任务恢复/1",
+      "kind": "演示数据",
+      "impact": 3,
+      "review": "支持立项",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-02-02",
+      "project": "demo-ai-research-final",
+      "text": "网络中断后不知道是否已经扣费。",
+      "source": "SIMULATED/任务恢复/2",
+      "kind": "演示数据",
+      "impact": 3,
+      "review": "待核对",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-02-03",
+      "project": "demo-ai-research-final",
+      "text": "需要保留失败任务的状态和输入。",
+      "source": "SIMULATED/任务恢复/3",
+      "kind": "演示数据",
+      "impact": 3,
+      "review": "证据不足",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-02-04",
+      "project": "demo-ai-research-final",
+      "text": "重试前希望看到上次失败原因。",
+      "source": "SIMULATED/任务恢复/4",
+      "kind": "演示数据",
+      "impact": 3,
+      "review": "待核对",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-03-01",
+      "project": "demo-ai-research-final",
+      "text": "第一次使用找不到创建项目的地方。",
+      "source": "SIMULATED/新手引导/1",
+      "kind": "演示数据",
+      "impact": 2,
+      "review": "支持立项",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-03-02",
+      "project": "demo-ai-research-final",
+      "text": "不知道工作区和需求看板分别做什么。",
+      "source": "SIMULATED/新手引导/2",
+      "kind": "演示数据",
+      "impact": 2,
+      "review": "待核对",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-03-03",
+      "project": "demo-ai-research-final",
+      "text": "空页面没有示例，难以开始。",
+      "source": "SIMULATED/新手引导/3",
+      "kind": "演示数据",
+      "impact": 2,
+      "review": "证据不足",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-03-04",
+      "project": "demo-ai-research-final",
+      "text": "录入反馈时不理解影响程度怎么选。",
+      "source": "SIMULATED/新手引导/4",
+      "kind": "演示数据",
+      "impact": 2,
+      "review": "待核对",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-04-01",
+      "project": "demo-ai-research-final",
+      "text": "工具A官网写支持视频，但没有说明限制。",
+      "source": "SIMULATED/竞品比较/1",
+      "kind": "演示数据",
+      "impact": 2,
+      "review": "支持立项",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-04-02",
+      "project": "demo-ai-research-final",
+      "text": "工具B免费额度和付费额度的口径不一致。",
+      "source": "SIMULATED/竞品比较/2",
+      "kind": "演示数据",
+      "impact": 2,
+      "review": "待核对",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-04-03",
+      "project": "demo-ai-research-final",
+      "text": "比较表把宣传语当成实际测试结果。",
+      "source": "SIMULATED/竞品比较/3",
+      "kind": "演示数据",
+      "impact": 2,
+      "review": "证据不足",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-04-04",
+      "project": "demo-ai-research-final",
+      "text": "不同时间的套餐价格直接放在一起容易误判。",
+      "source": "SIMULATED/竞品比较/4",
+      "kind": "演示数据",
+      "impact": 2,
+      "review": "待核对",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-05-01",
+      "project": "demo-ai-research-final",
+      "text": "达人素材缺少授权范围的记录。",
+      "source": "SIMULATED/KOL素材协作/1",
+      "kind": "演示数据",
+      "impact": 2,
+      "review": "支持立项",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-05-02",
+      "project": "demo-ai-research-final",
+      "text": "同一个视频有多版，发错了最终稿。",
+      "source": "SIMULATED/KOL素材协作/2",
+      "kind": "演示数据",
+      "impact": 2,
+      "review": "待核对",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-05-03",
+      "project": "demo-ai-research-final",
+      "text": "反馈散落在聊天里，找不到修改结论。",
+      "source": "SIMULATED/KOL素材协作/3",
+      "kind": "演示数据",
+      "impact": 2,
+      "review": "证据不足",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-05-04",
+      "project": "demo-ai-research-final",
+      "text": "需要知道谁负责审核并确认可发布。",
+      "source": "SIMULATED/KOL素材协作/4",
+      "kind": "演示数据",
+      "impact": 2,
+      "review": "待核对",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-06-01",
+      "project": "demo-ai-research-final",
+      "text": "几个活跃玩家的意见不一定代表全部玩家。",
+      "source": "SIMULATED/游戏社区研究/1",
+      "kind": "演示数据",
+      "impact": 2,
+      "review": "支持立项",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-06-02",
+      "project": "demo-ai-research-final",
+      "text": "只采集吐槽帖容易忽略满意用户。",
+      "source": "SIMULATED/游戏社区研究/2",
+      "kind": "演示数据",
+      "impact": 2,
+      "review": "待核对",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-06-03",
+      "project": "demo-ai-research-final",
+      "text": "不同游戏版本的反馈混在一起了。",
+      "source": "SIMULATED/游戏社区研究/3",
+      "kind": "演示数据",
+      "impact": 2,
+      "review": "证据不足",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": "SIM-06-04",
+      "project": "demo-ai-research-final",
+      "text": "希望研究结论标明样本和招募方式。",
+      "source": "SIMULATED/游戏社区研究/4",
+      "kind": "演示数据",
+      "impact": 2,
+      "review": "待核对",
+      "created": 1796884568.0194805
+    }
+  ],
+  "requirements": [
+    {
+      "id": "SIM-REQ-0",
+      "project": "demo-ai-research-final",
+      "title": "来源追溯改进（模拟需求）",
+      "scenario": "研究人员核对AI工具报告",
+      "solution": "给每条发现绑定原始材料编号、来源与证据类型",
+      "criteria": "导出后可逐条找到来源，重复材料不计作独立样本",
+      "result": "",
+      "status": "待分析",
+      "owner": "模拟负责人",
+      "priority": "P1",
+      "evidence": "[\"SIM-01-01\", \"SIM-01-02\", \"SIM-01-03\", \"SIM-01-04\"]",
+      "updated": 1796884568.0194805
+    },
+    {
+      "id": "SIM-REQ-1",
+      "project": "demo-ai-research-final",
+      "title": "任务恢复改进（模拟需求）",
+      "scenario": "运营处理内容生成任务",
+      "solution": "保留任务输入、失败原因与手动重试入口，不自动重复计费",
+      "criteria": "模拟超时后输入不丢失，重试需手动确认",
+      "result": "",
+      "status": "待验证",
+      "owner": "模拟负责人",
+      "priority": "P1",
+      "evidence": "[\"SIM-02-01\", \"SIM-02-02\", \"SIM-02-03\", \"SIM-02-04\"]",
+      "updated": 1796884568.0194805
+    },
+    {
+      "id": "SIM-REQ-2",
+      "project": "demo-ai-research-final",
+      "title": "新手引导改进（模拟需求）",
+      "scenario": "第一次使用的产品实习生",
+      "solution": "提供任务式空状态、字段说明和可隔离示例",
+      "criteria": "新用户可按引导创建一条反馈并转成需求",
+      "result": "",
+      "status": "开发中",
+      "owner": "模拟负责人",
+      "priority": "P2",
+      "evidence": "[\"SIM-03-01\", \"SIM-03-02\", \"SIM-03-03\", \"SIM-03-04\"]",
+      "updated": 1796884568.0194805
+    },
+    {
+      "id": "SIM-REQ-3",
+      "project": "demo-ai-research-final",
+      "title": "竞品比较改进（模拟需求）",
+      "scenario": "研究人员比较AI工具",
+      "solution": "统一记录版本、地区、采集日期和事实验证状态",
+      "criteria": "缺少版本或来源时报告标记待核查，不补造价格",
+      "result": "模拟验收结果：依据预设场景检查字段齐全，仅展示流程，不代表功能实际已开发或用户效果。",
+      "status": "已验收",
+      "owner": "模拟负责人",
+      "priority": "P2",
+      "evidence": "[\"SIM-04-01\", \"SIM-04-02\", \"SIM-04-03\", \"SIM-04-04\"]",
+      "updated": 1796884568.0194805
+    },
+    {
+      "id": "SIM-REQ-4",
+      "project": "demo-ai-research-final",
+      "title": "KOL素材协作改进（模拟需求）",
+      "scenario": "内容运营进行达人素材交接",
+      "solution": "记录素材版本、授权说明、负责人和审核结果",
+      "criteria": "交接包包含版本与人工审核结论，不自动声称获得授权",
+      "result": "",
+      "status": "待分析",
+      "owner": "模拟负责人",
+      "priority": "P2",
+      "evidence": "[\"SIM-05-01\", \"SIM-05-02\", \"SIM-05-03\", \"SIM-05-04\"]",
+      "updated": 1796884568.0194805
+    },
+    {
+      "id": "SIM-REQ-5",
+      "project": "demo-ai-research-final",
+      "title": "游戏社区研究改进（模拟需求）",
+      "scenario": "研究人员整理游戏社区反馈",
+      "solution": "记录版本和抽样局限，并把观点与结论分开",
+      "criteria": "简报注明目的性抽样，不输出未经支持的总体比例",
+      "result": "",
+      "status": "待验证",
+      "owner": "模拟负责人",
+      "priority": "P2",
+      "evidence": "[\"SIM-06-01\", \"SIM-06-02\", \"SIM-06-03\", \"SIM-06-04\"]",
+      "updated": 1796884568.0194805
+    }
+  ],
+  "history": [
+    {
+      "id": 3,
+      "req": "SIM-REQ-0",
+      "action": "模拟记录：创建 → 待分析",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": 4,
+      "req": "SIM-REQ-1",
+      "action": "模拟记录：创建 → 待验证",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": 5,
+      "req": "SIM-REQ-2",
+      "action": "模拟记录：创建 → 开发中",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": 6,
+      "req": "SIM-REQ-3",
+      "action": "模拟记录：创建 → 已验收",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": 7,
+      "req": "SIM-REQ-4",
+      "action": "模拟记录：创建 → 待分析",
+      "created": 1796884568.0194805
+    },
+    {
+      "id": 8,
+      "req": "SIM-REQ-5",
+      "action": "模拟记录：创建 → 待验证",
+      "created": 1796884568.0194805
+    }
+  ],
+  "analyses": [
+    {
+      "id": "SIM-REPORT",
+      "project": "demo-ai-research-final",
+      "mode": "模拟研究简报",
+      "result": "{\"summary\": \"模拟研究示例：24条合成反馈按六个场景整理，用于展示证据到需求的流程。不是大模型实际调用结果或真实市场研究。\", \"findings\": [{\"title\": \"来源追溯\", \"detail\": \"模拟材料反映的假设：给每条发现绑定原始材料编号、来源与证据类型。需要实际试用和用户访谈验证。\", \"evidence_ids\": [\"SIM-01-01\", \"SIM-01-02\"]}, {\"title\": \"任务恢复\", \"detail\": \"模拟材料反映的假设：保留任务输入、失败原因与手动重试入口，不自动重复计费。需要实际试用和用户访谈验证。\", \"evidence_ids\": [\"SIM-02-01\", \"SIM-02-02\"]}, {\"title\": \"新手引导\", \"detail\": \"模拟材料反映的假设：提供任务式空状态、字段说明和可隔离示例。需要实际试用和用户访谈验证。\", \"evidence_ids\": [\"SIM-03-01\", \"SIM-03-02\"]}, {\"title\": \"竞品比较\", \"detail\": \"模拟材料反映的假设：统一记录版本、地区、采集日期和事实验证状态。需要实际试用和用户访谈验证。\", \"evidence_ids\": [\"SIM-04-01\", \"SIM-04-02\"]}, {\"title\": \"KOL素材协作\", \"detail\": \"模拟材料反映的假设：记录素材版本、授权说明、负责人和审核结果。需要实际试用和用户访谈验证。\", \"evidence_ids\": [\"SIM-05-01\", \"SIM-05-02\"]}, {\"title\": \"游戏社区研究\", \"detail\": \"模拟材料反映的假设：记录版本和抽样局限，并把观点与结论分开。需要实际试用和用户访谈验证。\", \"evidence_ids\": [\"SIM-06-01\", \"SIM-06-02\"]}], \"requirements\": [{\"title\": \"来源追溯改进\", \"scenario\": \"研究人员核对AI工具报告\", \"solution\": \"给每条发现绑定原始材料编号、来源与证据类型\", \"criteria\": \"导出后可逐条找到来源，重复材料不计作独立样本\", \"priority\": \"P1\", \"evidence_ids\": [\"SIM-01-01\"]}, {\"title\": \"任务恢复改进\", \"scenario\": \"运营处理内容生成任务\", \"solution\": \"保留任务输入、失败原因与手动重试入口，不自动重复计费\", \"criteria\": \"模拟超时后输入不丢失，重试需手动确认\", \"priority\": \"P1\", \"evidence_ids\": [\"SIM-02-01\"]}, {\"title\": \"新手引导改进\", \"scenario\": \"第一次使用的产品实习生\", \"solution\": \"提供任务式空状态、字段说明和可隔离示例\", \"criteria\": \"新用户可按引导创建一条反馈并转成需求\", \"priority\": \"P1\", \"evidence_ids\": [\"SIM-03-01\"]}], \"limitations\": [\"全部为合成演示数据，不能当作真实用户研究。\", \"预置示例报告并非DeepSeek生成；真实调用结果另行保存。\", \"无实时联网检索；来源URL由操作者提供，模型不会自动验证网页。\"]}",
+      "model": "预置样例（非模型调用）",
+      "usage": "{}",
+      "created": 1796884568.0194805
+    }
+  ]
+}
