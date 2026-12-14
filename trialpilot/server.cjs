@@ -40,7 +40,16 @@ function server(key,request=fetch){
   finally{busy=false}
  })
 }
-module.exports={server}
+async function verify(key,request=fetch){
+ if(!key?.trim())throw Error('NO_KEY')
+ const r=await request('https://api.deepseek.com/models',{
+  headers:{Authorization:'Bearer '+key.trim()},redirect:'error',signal:AbortSignal.timeout(15000)
+ })
+ if(!r.ok)throw Error('Model HTTP '+r.status)
+ const models=(await r.json()).data
+ if(!Array.isArray(models)||!models.some(m=>m.id==='deepseek-flash'))throw Error('NO_FLASH')
+}
+module.exports={server,verify}
 if(require.main===module){
  const port=8936
  const key=process.env.DEEPSEEK_API_KEY?.trim()
@@ -48,9 +57,22 @@ if(require.main===module){
  delete process.env.DEEPSEEK_API_KEY
  const app=server(key)
  app.on('error',()=>{console.error('Cannot start on port 8936. Close the old instance first.');process.exitCode=1})
+ async function start(){
+ if(process.argv.includes('--verify')){
+  console.log('正在检查 DeepSeek 模型列表，不生成内容…')
+  try{await verify(key)}
+  catch(e){
+   console.error(errors[e.message]||(e.message==='NO_FLASH'?'未找到 deepseek-flash，请核对可用模型。':'无法读取模型列表，请检查网络及服务状态。'))
+   process.exitCode=1
+   return
+  }
+  console.log('模型列表检查通过。请使用模拟客户测试生成。')
+ }
  app.listen(port,'127.0.0.1',()=>{
   const url='http://127.0.0.1:'+port
   console.log('TrialPilot '+url+'  |  Ctrl+C to stop')
   if(process.argv.includes('--open')&&process.platform==='win32')require('node:child_process').execFile('rundll32.exe',['url.dll,FileProtocolHandler',url])
  })
+ }
+ start()
 }

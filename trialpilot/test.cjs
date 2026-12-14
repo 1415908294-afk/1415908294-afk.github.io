@@ -19,6 +19,17 @@ test('reject invented action or unsupported draft',async()=>{
 })
 
 const {server}=require('./server.cjs')
+test('preflight uses official models endpoint and handles authentication and model errors',async()=>{
+ const {verify}=require('./server.cjs')
+ await verify('mock',async(url,options)=>{
+  assert.equal(url,'https://api.deepseek.com/models')
+  assert.equal(options.redirect,'error')
+  assert.equal(options.headers.Authorization,'Bearer mock')
+  return Response.json({data:[{id:'deepseek-flash'}]})
+ })
+ await assert.rejects(verify('mock',async()=>new Response('',{status:401})),/HTTP 401/)
+ await assert.rejects(verify('mock',async()=>Response.json({data:[]})),/NO_FLASH/)
+})
 async function withServer(mock,check){
  const app=server('fixture-secret-not-for-use',mock)
  await new Promise(resolve=>app.listen(0,'127.0.0.1',resolve))

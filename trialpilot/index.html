@@ -1,18 +1,14 @@
 <!doctype html>
-<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TrialPilot · 试用客户跟进工作台</title>
-<link rel="stylesheet" href="style.css">
-<header><div><strong><i>◈</i> TrialPilot</strong><span>客户成功工作台</span><nav><button id="help">操作手册</button><a href="https://github.com/1415908294-afk/1415908294-afk.github.io/tree/main/trialpilot">GitHub ↗</a></nav></div></header>
-<main>
-<div class="top"><div><small>TRIALPILOT 1.1　 /　 <span id="source"></span></small><h1>今天先跟进谁？</h1></div>
-<div class="actions"><button id="load">导入 CSV</button><button class="primary" id="go">运行 Agent ↗</button></div></div>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TrialPilot · 试用跟进</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="wrap bar"><strong><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#6454e8"/><path d="M6 14 25 7 17 26l-2-8-9-4Z" fill="white"/><path d="m15 18 10-11-14 9Z" fill="#beb7ff"/></svg>TrialPilot</strong>
+<nav><button id="home" class="active" data-i="inbox">跟进工作台</button><button id="analytics" data-i="chart">数据复盘</button></nav>
+<div class="line right"><span id="sync"></span><button id="help" aria-label="操作手册" title="操作手册" data-i="help"></button><button id="settings" data-i="settings" aria-label="数据设置" title="数据设置"></button></div></div></header>
+<main class="wrap"><div class="row heading"><div class="line"><h1 id="pageTitle">试用客户跟进</h1><button id="source"></button></div><div class="line actions"><button id="report" data-i="down">导出</button><button id="load" data-i="upload">导入 CSV</button><button id="add" class="primary" data-i="plus">新增客户</button></div></div>
 <div id="stats"></div>
-<div id="trace" role="status"></div>
-<div class="layout">
-<section><div class="row"><h2>跟进队列</h2><select id="filter" aria-label="筛选状态"><option value="">全部状态</option><option>待审核</option><option>已审核</option><option>已复盘</option></select></div>
-<div id="queue"></div></section>
-<section id="detail"></section></div>
-<footer><span id="mode">本地规则模式</span> · 数据仅保留在当前页面，刷新清空 · 不会自动联系客户 <button id="report">导出复盘 Markdown ↓</button></footer>
-</main>
-<dialog id="modal"><div class="row"><h2 id="title"></h2><button id="close">关闭</button></div><div id="content"></div></dialog>
-<script src="engine.js"></script><script src="app.js"></script></html>
+<div id="workspace"><section class="sidebar"><div class="sidehead"><div class="row"><h2>客户队列 <span id="count"></span></h2><button id="sort" data-i="sort">优先级</button></div>
+<label class="search"><span id="lens"></span><input type="search" id="q" placeholder="搜索客户编号或阶段" aria-label="搜索客户"></label>
+<div class="line"><select id="filter" aria-label="审核状态"><option value="">全部状态</option><option>待审核</option><option>已审核</option><option>已复盘</option></select><select id="segment" aria-label="队列范围"><option value="">全部客户</option><option value="urgent">高优先级</option><option value="due">到期复访</option><option value="error">导出报错</option><option value="none">尚未导出</option></select></div></div>
+<div id="queue"></div></section><section id="detail"></section></div>
+<div id="review" hidden></div><footer class="row"><span id="mode"></span><a href="https://github.com/1415908294-afk/1415908294-afk.github.io/tree/main/trialpilot" target="_blank" rel="noopener">GitHub ↗</a></footer></main>
+<dialog id="modal"><div class="row"><h2 id="title"></h2><button id="close" aria-label="关闭" data-i="close"></button></div><div id="content"></div></dialog>
+<div id="toast" role="status" hidden></div><script src="engine.js"></script><script src="app.js"></script></body></html>
