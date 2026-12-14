@@ -4,7 +4,7 @@
 <link rel="stylesheet" href="style.css">
 <header><div><strong><i>◈</i> TrialPilot</strong><span>客户成功工作台</span><nav><button id="help">操作手册</button><a href="https://github.com/1415908294-afk/1415908294-afk.github.io/tree/main/trialpilot">GitHub ↗</a></nav></div></header>
 <main>
-<div class="top"><div><small>TRIAL OPERATIONS　 /　 <span id="source"></span></small><h1>今天先跟进谁？</h1></div>
+<div class="top"><div><small>TRIALPILOT 1.1　 /　 <span id="source"></span></small><h1>今天先跟进谁？</h1></div>
 <div class="actions"><button id="load">导入 CSV</button><button class="primary" id="go">运行 Agent ↗</button></div></div>
 <div id="stats"></div>
 <div id="trace" role="status"></div>
@@ -12,7 +12,7 @@
 <section><div class="row"><h2>跟进队列</h2><select id="filter" aria-label="筛选状态"><option value="">全部状态</option><option>待审核</option><option>已审核</option><option>已复盘</option></select></div>
 <div id="queue"></div></section>
 <section id="detail"></section></div>
-<footer>浏览器本地规则模式 · 数据仅保留在当前页面，刷新清空 · 不会自动联系客户 <button id="report">导出复盘 Markdown ↓</button></footer>
+<footer><span id="mode">本地规则模式</span> · 数据仅保留在当前页面，刷新清空 · 不会自动联系客户 <button id="report">导出复盘 Markdown ↓</button></footer>
 </main>
 <dialog id="modal"><div class="row"><h2 id="title"></h2><button id="close">关闭</button></div><div id="content"></div></dialog>
 <script src="engine.js"></script><script src="app.js"></script></html>

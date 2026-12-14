@@ -17,3 +17,44 @@ test('reject invented action or unsupported draft',async()=>{
  await assert.rejects(generate(sample,async()=>call('send_mail')))
  await assert.rejects(generate(sample,async()=>({role:'assistant',content:'Hi'})))
 })
+
+const {server}=require('./server.cjs')
+async function withServer(mock,check){
+ const app=server('fixture-secret-not-for-use',mock)
+ await new Promise(resolve=>app.listen(0,'127.0.0.1',resolve))
+ const origin='http://127.0.0.1:'+app.address().port
+ const post=(record,from=origin)=>fetch(origin+'/api/draft',{method:'POST',headers:{'Content-Type':'application/json','X-TrialPilot':'review',Origin:from},body:JSON.stringify({raw:sample.split('\n')[0]+'\n'+record})})
+ try{await check(post,origin)}finally{app.close()}
+}
+test('local server rejects wrong origins, identifiers and opt outs',async()=>{
+ await withServer(()=>assert.fail(),async(post,origin)=>{
+  assert.equal((await post('Trial,1,1,0,error,trial','https://example.org')).status,403)
+  assert.equal((await post('Trial,1,1,0,error,optout')).status,400)
+  assert.equal((await post('Orbit,1,1,0,error,trial')).status,400)
+  assert.equal((await fetch(origin+'/agent.cjs')).status,404)
+  const html=await (await fetch(origin)).text()
+  assert.match(html,/data-local/);assert.doesNotMatch(html,/fixture-secret/)
+ })
+})
+test('DeepSeek adapter enforces tool evidence, redaction and usage counters',async()=>{
+ const mock=async(url,r)=>{
+  assert.equal(url,'https://api.deepseek.com/chat/completions')
+  assert.equal(r.redirect,'error')
+  const p=JSON.parse(r.body)
+  assert.equal(p.model,'deepseek-flash');assert.equal(p.thinking.type,'disabled')
+  assert.doesNotMatch(r.body,/fixture-secret|Northstar/)
+  const message=p.tools?call(p.tools[0].function.name):{role:'assistant',content:'What file type did you try?'}
+  return Response.json({choices:[{finish_reason:p.tools?'tool_calls':'stop',message}],usage:{total_tokens:100}})
+ }
+ await withServer(mock,async post=>{
+  const res=await post('Trial,1,1,0,error,trial')
+  assert.equal(res.status,200)
+  const data=await res.json();assert.equal(data.usage.tokens,300);assert.equal(data.trace.length,2)
+ })
+})
+test('provider authentication failure is sanitized',async()=>{
+ await withServer(async()=>new Response('fixture-secret',{status:401}),async post=>{
+  const res=await post('Trial,1,1,0,error,trial')
+  assert.equal(res.status,502);const s=await res.text();assert.match(s,/认证失败/);assert.doesNotMatch(s,/fixture-secret/)
+ })
+})
